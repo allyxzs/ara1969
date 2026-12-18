@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="458" viewBox="0 0 720 458">
+<rect width="720" height="458" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Cooking time by dish (min)</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">jollof</text>
+<rect x="170" y="56" width="281.1" height="34" rx="8" fill="#f87171"/>
+<text x="461.1" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">55</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">egusi</text>
+<rect x="170" y="104" width="230" height="34" rx="8" fill="#f87171"/>
+<text x="410" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">45</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">waakye</text>
+<rect x="170" y="152" width="306.7" height="34" rx="8" fill="#f87171"/>
+<text x="486.7" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">60</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">thieboudienne</text>
+<rect x="170" y="200" width="357.8" height="34" rx="8" fill="#f87171"/>
+<text x="537.8" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">70</text>
+<text x="24" y="270" font-family="sans-serif" font-size="15" fill="#9fb0c7">doro wat</text>
+<rect x="170" y="248" width="460" height="34" rx="8" fill="#f87171"/>
+<text x="640" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">90</text>
+<text x="24" y="318" font-family="sans-serif" font-size="15" fill="#9fb0c7">nyama choma</text>
+<rect x="170" y="296" width="204.4" height="34" rx="8" fill="#f87171"/>
+<text x="384.4" y="318" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">40</text>
+<text x="24" y="366" font-family="sans-serif" font-size="15" fill="#9fb0c7">pilau</text>
+<rect x="170" y="344" width="230" height="34" rx="8" fill="#f87171"/>
+<text x="410" y="366" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">45</text>
+<text x="24" y="414" font-family="sans-serif" font-size="15" fill="#9fb0c7">matoke</text>
+<rect x="170" y="392" width="255.6" height="34" rx="8" fill="#f87171"/>
+<text x="435.6" y="414" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">50</text>
+</svg>
